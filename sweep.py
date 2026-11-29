@@ -32,7 +32,8 @@ EXCLUDE_IDS = {                 # 用户确认过的永久排除
     "377595218856", "206680618249", "227279680039", "256055431624", "305497274750",
     "366661759506", "267777199999", "278437041334", "128105830282",
     "206726057794",
-    "146893898458", "178538730092"}             # Kingston KTH-PL421LQ/32G = 4Rx4 LRDIMM
+    "146893898458", "178538730092",             # Kingston KTH-PL421LQ/32G = 4Rx4 LRDIMM
+    "406687413059"}                             # 用户 2026-11-29 永久排除
 GPU_CAT = "27386"
 ACC = re.compile(r"bracket|cooler", re.I)   # 便宜且标题带这些词 = 配件；价格正常的是“带挡板”的整卡
 BAD = re.compile(
@@ -58,13 +59,14 @@ MODELS = {
  "RTX 5000 Ada": ("RTX 5000 Ada 32GB",     3000, 1, r"5000.*ada|ada.*5000", r"", GPU_CAT),
  "RTX 6000 Ada": ("RTX 6000 Ada 48GB",     7000, 1, r"6000.*ada|ada.*6000", r"", GPU_CAT),
  "RTX 5880 Ada": ("RTX 5880 Ada 48GB",     5000, 1, r"5880", r"", GPU_CAT),
- "P4000":        ("Quadro P4000 8GB",       140, 3, r"p4000", r"", GPU_CAT),
+ "P4000":        ("Quadro P4000 8GB",       150, 3, r"p4000", r"", GPU_CAT),
  "T1000 4GB":    ("NVIDIA T1000 4GB",       180, 1, r"t1000", r"8 ?gb", GPU_CAT),
  "T1000 8GB":    ("NVIDIA T1000 8GB",       240, 1, r"t1000.*8 ?gb|8 ?gb.*t1000", r"", GPU_CAT),
  "P2000":        ("Quadro P2000 5GB",        70, 5, r"p2000", r"", GPU_CAT),
  "P2200":        ("Quadro P2200 5GB",        80, 5, r"p2200", r"", GPU_CAT),
  "P1000":        ("Quadro P1000 4GB",        40, 5, r"p1000", r"", GPU_CAT),
- "DDR4 ECC 32GB":("32GB DDR4 ECC",        100, 1, r"32 ?gb.*2rx4|2rx4.*32 ?gb", r"(?<!\d)(8|16|64|128) ?gb|sodimm|so-dimm|udimm|\b([2-9]|\d\d) ?x ?32 ?gb|32 ?gb ?x ?([2-9]|\d\d)\b", ""),
+# 内存暂时不买（用户 2026-11-29）；恢复时去掉下一行开头的 #
+# "DDR4 ECC 32GB":("32GB DDR4 ECC",        100, 1, r"32 ?gb.*2rx4|2rx4.*32 ?gb", r"(?<!\d)(8|16|64|128) ?gb|sodimm|so-dimm|udimm|\b([2-9]|\d\d) ?x ?32 ?gb|32 ?gb ?x ?([2-9]|\d\d)\b", ""),
 }
 CALLS = {"token": 0, "search": 0, "item": 0, "skipped": 0}
 TRACE = ""                      # --trace=商品编号：在日志里打印这件商品在每一步的情况
@@ -472,7 +474,7 @@ def main():
             pass
     if from_json:                               # 仅用于离线测试渲染
         res = json.load(open(from_json, encoding="utf-8"))
-        res["items"] = [r for r in res["items"] if r["id"] not in EXCLUDE_IDS and title_ok(r["model"], r["title"])]
+        res["items"] = [r for r in res["items"] if r["id"] not in EXCLUDE_IDS and r["model"] in MODELS and title_ok(r["model"], r["title"])]
         for r in res["items"]:
             r.setdefault("qtyMore", r.get("qtyText", "").startswith("超过"))
         if bulk and board:
