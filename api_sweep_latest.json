@@ -1,5 +1,5 @@
 {
- "queryTimeAmsterdam": "2026-11-29 12:05",
+ "queryTimeAmsterdam": "2026-11-29 13:05",
  "shipTo": "19713",
  "apiCalls": {
   "token": 1,
@@ -7,7 +7,7 @@
   "item": 152,
   "skipped": 203
  },
- "seconds": 20.3,
+ "seconds": 49.4,
  "errors": [],
  "items": [
   {
