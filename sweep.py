@@ -48,23 +48,24 @@ BAD = re.compile(
 
 # 型号: (搜索词, 目标价, 最低数量, 必须匹配, 不能匹配, 类目)
 MODELS = {
- "RTX 4000":     ("Quadro RTX 4000 8GB",    175, 1, r"rtx ?4000", r"ada|a4000|sff|20 ?gb|16 ?gb", GPU_CAT),
- "RTX 5000":     ("Quadro RTX 5000 16GB",   425, 1, r"rtx ?5000", r"ada|a5000|32 ?gb", GPU_CAT),
- "RTX 6000":     ("Quadro RTX 6000 24GB",   800, 1, r"rtx ?6000", r"ada|a6000|48 ?gb", GPU_CAT),
- "A2000":        ("RTX A2000",              310, 1, r"a2000", r"\b[48] ?gb", GPU_CAT),
- "A4000":        ("RTX A4000 16GB",         900, 1, r"a4000", r"a4000h", GPU_CAT),
- "A5000":        ("RTX A5000 24GB",        2100, 1, r"a5000", r"", GPU_CAT),
- "A6000":        ("RTX A6000 48GB",        3500, 1, r"a6000", r"", GPU_CAT),
- "RTX 4000 Ada": ("RTX 4000 Ada 20GB",     1100, 1, r"4000.*ada|ada.*4000", r"", GPU_CAT),
- "RTX 5000 Ada": ("RTX 5000 Ada 32GB",     3000, 1, r"5000.*ada|ada.*5000", r"", GPU_CAT),
- "RTX 6000 Ada": ("RTX 6000 Ada 48GB",     7000, 1, r"6000.*ada|ada.*6000", r"", GPU_CAT),
- "RTX 5880 Ada": ("RTX 5880 Ada 48GB",     5000, 1, r"5880", r"", GPU_CAT),
+# 型号和目标价按用户 2026-11-30 的清单；带 # 的行是暂停查询的型号，恢复时去掉行首的 #
+ "RTX 4000":     ("Quadro RTX 4000 8GB",    170, 1, r"rtx ?4000", r"ada|a4000|sff|20 ?gb|16 ?gb", GPU_CAT),
+# "RTX 5000":     ("Quadro RTX 5000 16GB",   425, 1, r"rtx ?5000", r"ada|a5000|32 ?gb", GPU_CAT),
+ "RTX 6000":     ("Quadro RTX 6000 24GB",   780, 1, r"rtx ?6000", r"ada|a6000|48 ?gb", GPU_CAT),
+ "A2000":        ("RTX A2000",              300, 1, r"a2000", r"\b[48] ?gb", GPU_CAT),
+ "A4000":        ("RTX A4000 16GB",         930, 1, r"a4000", r"a4000h", GPU_CAT),
+ "A5000":        ("RTX A5000 24GB",        2000, 1, r"a5000", r"", GPU_CAT),
+# "A6000":        ("RTX A6000 48GB",        3500, 1, r"a6000", r"", GPU_CAT),
+ "RTX 4000 Ada": ("RTX 4000 Ada 20GB",     1000, 1, r"4000.*ada|ada.*4000", r"", GPU_CAT),
+ "RTX 5000 Ada": ("RTX 5000 Ada 32GB",     3200, 1, r"5000.*ada|ada.*5000", r"", GPU_CAT),
+ "RTX 6000 Ada": ("RTX 6000 Ada 48GB",     6500, 1, r"6000.*ada|ada.*6000", r"", GPU_CAT),
+# "RTX 5880 Ada": ("RTX 5880 Ada 48GB",     5000, 1, r"5880", r"", GPU_CAT),
  "P4000":        ("Quadro P4000 8GB",       150, 3, r"p4000", r"", GPU_CAT),
- "T1000 4GB":    ("NVIDIA T1000 4GB",       180, 1, r"t1000", r"8 ?gb", GPU_CAT),
- "T1000 8GB":    ("NVIDIA T1000 8GB",       240, 1, r"t1000.*8 ?gb|8 ?gb.*t1000", r"", GPU_CAT),
+# "T1000 4GB":    ("NVIDIA T1000 4GB",       180, 1, r"t1000", r"8 ?gb", GPU_CAT),
+# "T1000 8GB":    ("NVIDIA T1000 8GB",       240, 1, r"t1000.*8 ?gb|8 ?gb.*t1000", r"", GPU_CAT),
  "P2000":        ("Quadro P2000 5GB",        70, 5, r"p2000", r"", GPU_CAT),
  "P2200":        ("Quadro P2200 5GB",        80, 5, r"p2200", r"", GPU_CAT),
- "P1000":        ("Quadro P1000 4GB",        40, 5, r"p1000", r"", GPU_CAT),
+# "P1000":        ("Quadro P1000 4GB",        40, 5, r"p1000", r"", GPU_CAT),
 # 内存暂时不买（用户 2026-11-29）；恢复时去掉下一行开头的 #
 # "DDR4 ECC 32GB":("32GB DDR4 ECC",        100, 1, r"32 ?gb.*2rx4|2rx4.*32 ?gb", r"(?<!\d)(8|16|64|128) ?gb|sodimm|so-dimm|udimm|\b([2-9]|\d\d) ?x ?32 ?gb|32 ?gb ?x ?([2-9]|\d\d)\b", ""),
 }
