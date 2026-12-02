@@ -5,7 +5,7 @@
   python3 sweep.py                 # 查询全部型号，写 api_sweep_latest.json 并打印摘要
   python3 sweep.py A4000 P2000     # 只查指定型号
   python3 sweep.py --board         # 查询后把结果写进同目录 index.html（行情板）
-  python3 sweep.py --board --gate  # 同上，但只在阿姆斯特丹 8:00–01:00 之间运行
+  python3 sweep.py --board --gate  # 同上，但只在阿姆斯特丹 08:00–00:50 之间运行
   python3 sweep.py --bulk --board  # 高数量板：只留可买数量 > 10 的，价格上限 = 目标 x1.40
   python3 sweep.py --wide --board  # 按 x1.40 查一次并保存 api_sweep_latest.json（供高数量板共用），行情板只显示 x1.15 以内
   python3 sweep.py --bulk --board --from-json=FILE   # 不调用 API，用已保存的结果更新高数量板
@@ -460,8 +460,9 @@ def main():
     bad = [n for n in names if n not in MODELS]
     if bad:
         sys.exit(f"未知型号: {bad}；可选: {list(MODELS)}")
-    if gate and datetime.now(AMS).hour in range(2, 8):
-        print("阿姆斯特丹 02:00–08:00 之间不查询，本轮跳过。")
+    _n = datetime.now(AMS)
+    if gate and 50 <= _n.hour * 60 + _n.minute < 8 * 60:   # 运行时段 08:00–00:30（留 20 分钟给延迟的触发）
+        print("阿姆斯特丹 00:50–08:00 之间不查询，本轮跳过。")
         return
     min_iv = next((int(a.split("=", 1)[1]) for a in args if a.startswith("--min-interval=")), 0)
     if min_iv and not from_json:                # 定时任务每小时触发多次，距上一轮不足 N 分钟就跳过

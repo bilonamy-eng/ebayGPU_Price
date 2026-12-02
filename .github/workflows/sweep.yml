@@ -1,14 +1,14 @@
 name: eBay API sweep
 on:
   schedule:
-    - cron: "*/5 * * * *"   # GitHub 定时经常延迟或漏跑，所以每 15 分钟触发；脚本保证两轮至少间隔 50 分钟，并跳过阿姆斯特丹 02:00–08:00
+    - cron: "*/5 * * * *"   # GitHub 定时经常延迟或漏跑，所以频繁触发；脚本保证两轮至少间隔 28 分钟（约每半小时一轮），只在阿姆斯特丹 08:00–00:50 运行
   workflow_dispatch:
     inputs:
       args:
         description: "调试用：直接传给 sweep.py 的参数（留空 = 正常跑一轮并更新行情板）"
         default: ""
       force:
-        description: "立即跑一轮，忽略“两轮至少间隔 50 分钟”的限制"
+        description: "立即跑一轮，忽略“两轮至少间隔 28 分钟”的限制"
         type: boolean
         default: false
 permissions:
@@ -29,7 +29,7 @@ jobs:
         env:
           EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
           EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
-        run: python3 sweep.py ${{ inputs.args || format('--wide --board {0} {1}', github.event_name == 'schedule' && '--gate' || '', inputs.force && ' ' || '--min-interval=50') }}
+        run: python3 sweep.py ${{ inputs.args || format('--wide --board {0} {1}', github.event_name == 'schedule' && '--gate' || '', inputs.force && ' ' || '--min-interval=28') }}
       - name: Commit board
         run: |
           if [ -n "${{ inputs.args }}" ]; then echo "debug run, nothing committed"; exit 0; fi
