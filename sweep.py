@@ -465,6 +465,8 @@ def main():
         print("阿姆斯特丹 00:50–08:00 之间不查询，本轮跳过。")
         return
     min_iv = next((int(a.split("=", 1)[1]) for a in args if a.startswith("--min-interval=")), 0)
+    if gate and min_iv and 8 <= _n.hour < 12:   # 08:00–12:00（美国非工作时间）只每小时一轮
+        min_iv = max(min_iv, 50)
     if min_iv and not from_json:                # 定时任务每小时触发多次，距上一轮不足 N 分钟就跳过
         try:
             last = json.load(open(os.path.join(HERE, "api_sweep_latest.json"), encoding="utf-8"))["queryTimeAmsterdam"]
