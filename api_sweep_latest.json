@@ -1,5 +1,5 @@
 {
- "queryTimeAmsterdam": "2026-12-07 13:05",
+ "queryTimeAmsterdam": "2026-12-07 13:34",
  "shipTo": "19713",
  "apiCalls": {
   "token": 1,
@@ -7,7 +7,7 @@
   "item": 112,
   "skipped": 161
  },
- "seconds": 17.9,
+ "seconds": 16.1,
  "errors": [],
  "items": [
   {
@@ -436,7 +436,7 @@
    "bestOffer": true,
    "condition": "Used",
    "seller": "techredo-recharge",
-   "feedback": 2909,
+   "feedback": 2910,
    "positive": "99.9",
    "url": "https://www.ebay.com/itm/366849528314",
    "gone": false,
@@ -528,7 +528,7 @@
    "bestOffer": false,
    "condition": "Excellent - Refurbished",
    "seller": "itsworthmore",
-   "feedback": 198221,
+   "feedback": 198224,
    "positive": "99.6",
    "url": "https://www.ebay.com/itm/287061660937",
    "gone": false,
@@ -643,7 +643,7 @@
    "bestOffer": true,
    "condition": "Used",
    "seller": "egoods.supply",
-   "feedback": 27528,
+   "feedback": 27529,
    "positive": "99.9",
    "url": "https://www.ebay.com/itm/286077522287",
    "gone": false,
@@ -735,7 +735,7 @@
    "bestOffer": false,
    "condition": "Excellent - Refurbished",
    "seller": "itsworthmore",
-   "feedback": 198221,
+   "feedback": 198224,
    "positive": "99.6",
    "url": "https://www.ebay.com/itm/900070865761",
    "gone": false,
