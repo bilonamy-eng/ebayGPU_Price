@@ -61,6 +61,7 @@ MODELS = {
  "RTX 6000 Ada": ("RTX 6000 Ada 48GB",     6500, 1, r"6000.*ada|ada.*6000", r"", GPU_CAT),
 # "RTX 5880 Ada": ("RTX 5880 Ada 48GB",     5000, 1, r"5880", r"", GPU_CAT),
  "P4000":        ("Quadro P4000 8GB",       150, 3, r"p4000", r"", GPU_CAT),
+ "P5000":        ("Quadro P5000 16GB",      220, 1, r"p5000", r"", GPU_CAT),   # 用户 2026-12-10 添加
 # "T1000 4GB":    ("NVIDIA T1000 4GB",       180, 1, r"t1000", r"8 ?gb", GPU_CAT),
 # "T1000 8GB":    ("NVIDIA T1000 8GB",       240, 1, r"t1000.*8 ?gb|8 ?gb.*t1000", r"", GPU_CAT),
  "P2000":        ("Quadro P2000 5GB",        70, 5, r"p2000", r"", GPU_CAT),
