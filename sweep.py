@@ -35,6 +35,8 @@ EXCLUDE_IDS = {                 # 用户确认过的永久排除
     "146893898458", "178538730092",             # Kingston KTH-PL421LQ/32G = 4Rx4 LRDIMM
     "406687413059",                             # 用户 2026-11-29 永久排除
     "227654991385"}                             # 用户 2026-12-11 永久排除（笔记本配件）
+EXCLUDE_SELLERS = {             # 用户不买的卖家（小写用户名），两块板都不显示
+    "airshipgambler"}                           # 用户 2026-12-11 排除
 GPU_CAT = "27386"
 ACC = re.compile(r"bracket|cooler|adapter", re.I)   # 便宜且标题带这些词 = 配件；价格正常的是“带挡板/带转接线”的整卡（adapter 用户 2026-12-11 从 BAD 移到这里）
 BAD = re.compile(
@@ -191,6 +193,8 @@ def search(model, tok):
             continue
         if "FIXED_PRICE" not in it.get("buyingOptions", []):
             continue
+        if (it.get("seller", {}).get("username") or "").lower() in EXCLUDE_SELLERS:
+            continue                          # 用户不买的卖家
         if not it.get("shippingOptions"):
             continue                          # 没有任何配送选项 = 只能自提，排除
         sc = ship_cost(it.get("shippingOptions"))   # None = 按地址计算的运费，搜索结果里不给金额，稍后从商品详情取
@@ -480,7 +484,7 @@ def main():
             pass
     if from_json:                               # 仅用于离线测试渲染
         res = json.load(open(from_json, encoding="utf-8"))
-        res["items"] = [r for r in res["items"] if r["id"] not in EXCLUDE_IDS and r["model"] in MODELS and title_ok(r["model"], r["title"])]
+        res["items"] = [r for r in res["items"] if r["id"] not in EXCLUDE_IDS and (r.get("seller") or "").lower() not in EXCLUDE_SELLERS and r["model"] in MODELS and title_ok(r["model"], r["title"])]
         for r in res["items"]:
             r.setdefault("qtyMore", r.get("qtyText", "").startswith("超过"))
         if bulk and board:
