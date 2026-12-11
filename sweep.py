@@ -36,11 +36,11 @@ EXCLUDE_IDS = {                 # 用户确认过的永久排除
     "406687413059",                             # 用户 2026-11-29 永久排除
     "227654991385"}                             # 用户 2026-12-11 永久排除（笔记本配件）
 GPU_CAT = "27386"
-ACC = re.compile(r"bracket|cooler", re.I)   # 便宜且标题带这些词 = 配件；价格正常的是“带挡板”的整卡
+ACC = re.compile(r"bracket|cooler|adapter", re.I)   # 便宜且标题带这些词 = 配件；价格正常的是“带挡板/带转接线”的整卡（adapter 用户 2026-12-11 从 BAD 移到这里）
 BAD = re.compile(
     r"for parts|not working|broken|faulty|defective|as[- ]is|untested|no video|"
     r"laptop|mobile|mxm|fan only|heatsink|heat sink|shroud|backplate|retention|extender|baffle|"
-    r"thermal|copper|\bplate\b|\bpads?\b|\bcable\b|adapter|replacement fan|\bfan for\b|"
+    r"thermal|copper|\bplate\b|\bpads?\b|\bcable\b|replacement fan|\bfan for\b|"
     r"box only|empty box|water ?block|passive|fanless|lrdimm|4rx4|ddr3|pc3l?-|read desc|"
     r"load.?reduced|quad.?rank|\bk[a-z]{2}-[a-z]{2}\d{3}lq|-l\b(?=.*pc4)|pc4-\d{4,5}[a-z]?-l\b|"   # LRDIMM 的其他写法（Kingston 料号 …LQ/32G、PC4-2133P-L）
     # 笔记本/迷你工作站显卡模块、改装配件、多件打包
