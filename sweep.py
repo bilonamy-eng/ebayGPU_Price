@@ -284,7 +284,7 @@ def sweep(models, bulk=False):
                 print("TRACE getItems avail:", json.dumps(its[0].get("estimatedAvailabilities"), ensure_ascii=False)[:300])
         except RuntimeError as e:
             print("TRACE getItems failed:", str(e)[:300])
-    # 省额度：价格在行情板范围内的、上次数量 >10 的、没见过的，每轮都重新读库存；
+    # 省额度：含运费总价在行情板范围内的、上次数量 >10 的、没见过的、价格或运费变了的，每轮都重新读库存；
     # 其余（只可能进高数量板、但上次确认数量 ≤10）每 RECHECK_H 小时才重读一次。
     try:
         cache = json.load(open(QTY_CACHE, encoding="utf-8"))
@@ -294,8 +294,12 @@ def sweep(models, bulk=False):
     todo = []
     for r in rows:
         c = cache.get(r["id"])
-        in_price_range = r["price"] <= r["target"] * PRICE_CAP
-        if (in_price_range or not c or now - c["t"] > RECHECK_H * 3600 or c.get("bulk") or c.get("price") != r["price"]
+        r["_st"] = r["total"]                     # 搜索阶段看到的总价，用来发现运费/价格变化
+        # 搜索结果已给出运费时按“含运费总价”判断是否在行情板范围内；运费未知时才退回按商品价判断。
+        # （商品价在范围内但加运费后超出的，不可能上行情板，只可能进高数量板，按下面的 6 小时规则处理。）
+        known = r["shipping"] is not None
+        in_price_range = (r["total"] if known else r["price"]) <= r["target"] * PRICE_CAP
+        if (in_price_range or not c or now - c["t"] > RECHECK_H * 3600 or c.get("bulk") or c.get("price") != r["price"] or c.get("total", r["total"]) != r["total"]
                 or r["id"] == TRACE):
             todo.append(r)
         else:
@@ -304,7 +308,7 @@ def sweep(models, bulk=False):
         rows = list(ex.map(lambda r: detail(r, tok), todo))
     for r in rows:
         if not r.get("detailError"):
-            cache[r["id"]] = {"t": int(now), "bulk": bool(is_bulk(r)), "price": r["price"]}
+            cache[r["id"]] = {"t": int(now), "bulk": bool(is_bulk(r)), "price": r["price"], "total": r.get("_st", r["total"])}
     cache = {k: v for k, v in cache.items() if now - v["t"] < 3 * 86400}
     with open(QTY_CACHE, "w", encoding="utf-8") as f:
         json.dump(cache, f, separators=(",", ":"))
@@ -316,6 +320,7 @@ def sweep(models, bulk=False):
     for r in rows:
         r["status"] = status(r)
         r.pop("apiId", None)
+        r.pop("_st", None)
     order = list(MODELS)
     rows.sort(key=lambda r: (order.index(r["model"]), r["total"]))
     return {"queryTimeAmsterdam": datetime.now(AMS).strftime("%Y-%m-%d %H:%M"), "shipTo": ZIP,
