@@ -4,6 +4,8 @@
 用法:
   python3 sweep.py                 # 查询全部型号，写 api_sweep_latest.json 并打印摘要
   python3 sweep.py A4000 P2000     # 只查指定型号
+  python3 sweep.py --all A4000     # 同上，并把上限内的全部候选都打印出来（默认只打印可直接买/可还价）
+  python3 sweep.py --list          # 列出当前查询的型号
   python3 sweep.py --board         # 查询后把结果写进同目录 index.html（行情板）
   python3 sweep.py --board --gate  # 同上，但只在阿姆斯特丹 08:00–00:50 之间运行
   python3 sweep.py --bulk --board  # 高数量板：只留可买数量 > 10 的，价格上限 = 目标 x1.40
@@ -462,6 +464,9 @@ def main():
         if not r.get("rateLimits"):
             print("QUOTA raw:", json.dumps(r)[:500])
         return
+    if "--list" in args:
+        print("\n".join(MODELS))
+        return
     names = [a for a in args if not a.startswith("--")]
     bad = [n for n in names if n not in MODELS]
     if bad:
@@ -507,7 +512,7 @@ def main():
     for d in DIAG:
         print("  " + d)
     for r in rows:
-        if bulk or r.get("status") in ("可直接买", "可还价"):
+        if bulk or "--all" in args or r.get("status") in ("可直接买", "可还价"):
             print(f"[{r['status']}] {r['model']} ${r['total']:.2f}（目标 ${r['target']}）{r['qtyText']} "
                   f"{'可还价' if r['bestOffer'] else '不可还价'} {r['seller']} {r['url']}")
     if board:
