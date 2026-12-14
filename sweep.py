@@ -79,6 +79,7 @@ MODELS = {
 CALLS = {"token": 0, "search": 0, "item": 0, "skipped": 0}
 TRACE = ""                      # --trace=商品编号：在日志里打印这件商品在每一步的情况
 QTY_CACHE = os.path.join(HERE, "api_qty_cache.json")
+NEW_H = 24                      # 行情板：首次出现不到 24 小时的候选标“新”（用户 2026-12-14）
 RECHECK_H = 6                   # 行情板范围以外、且上次查到数量 ≤10 的商品，每 6 小时才重新读一次库存（省 API 额度）
 DIAG = []                       # 每个型号的搜索诊断，打印在日志里
 
@@ -329,6 +330,25 @@ def sweep(models, bulk=False):
 
 
 # ---------- 行情板 ----------
+def mark_new(res, prev_seen):
+    """记录每个行情板候选第一次出现的时间（存在 api_sweep_latest.json 的 seen 里），给 NEW_H 小时内新出现的加 firstSeen。
+    prev_seen 为 None = 以前没有记录（功能上线后的第一轮）：全部当作旧的，不标新。"""
+    now = int(time.time())
+    seen = dict(prev_seen or {})
+    for r in res["items"]:
+        if r["total"] > r["target"] * PRICE_CAP:
+            continue
+        s = seen.get(r["id"])
+        if s:
+            s["l"] = now
+        else:
+            s = seen[r["id"]] = {"f": 0 if prev_seen is None else now, "l": now}
+        if s["f"] and now - s["f"] < NEW_H * 3600:
+            r["firstSeen"] = datetime.fromtimestamp(s["f"], AMS).strftime("%m-%d %H:%M")
+            r["newThisRound"] = s["f"] == now
+    res["seen"] = {k: v for k, v in seen.items() if now - v["l"] < 3 * 86400}   # 消失超过 3 天再出现的算新
+
+
 def skip_note(c):
     n = c.get("skipped", 0)
     return f"（另有 {n} 件数量 ≤10 的沿用 {RECHECK_H} 小时内的记录）" if n else ""
@@ -371,12 +391,14 @@ def render_board(res, path):
         D.append([r["model"], r["id"], r["total"], r["target"], qty_code(r), "", fbtxt, title])
         PS[r["id"]] = [f"{r['price']:,.2f}", "?" if r["shipping"] is None else "Free" if not r["shipping"] else f"US ${r['shipping']:.2f}"]
         SM[r["id"]] = [r.get("seller") or "", since.get(r.get("seller") or "", "")]
+    NEW = {r["id"]: r["firstSeen"] for r in res["items"] if r.get("firstSeen")}   # 24 小时内新出现: 编号 → 首次出现时间
     c = res["apiCalls"]
     stat = f"{c['search']} 次搜索 · {c['item']} 次库存读取{skip_note(c)} · {len(res['errors'])} 个错误 · 用时 {res['seconds']:.0f} 秒"
     subs = [
         (r"^var D=.*$", "var D=" + js(D) + ";"),
         (r"^var PS=.*$", "var PS=" + js(PS) + ";"),
         (r"^var SM=.*$", "var SM=" + js(SM) + ";"),
+        (r"^var NEW=.*$", "var NEW=" + js(NEW) + ";"),
         (r"^var ORDER=.*$", "var ORDER=" + js(list(MODELS)) + ";"),
         (r"(查询时间（阿姆斯特丹）<b>)[^<]*(</b>)", r"\g<1>" + res["queryTimeAmsterdam"] + r"\g<2>"),
         (r"<span>(金丝雀|数据来源)[^<]*<b>[^<]*</b></span>", "<span>数据来源 eBay 官方 API <b>" + stat + "</b></span>"),
@@ -504,7 +526,15 @@ def main():
                 print(f"高数量板已经是 {cur.group(1)} 这一轮的数据，不重复更新。")
                 return
     else:
+        try:
+            prev_seen = json.load(open(os.path.join(HERE, "api_sweep_latest.json"), encoding="utf-8")).get("seen")
+        except (OSError, ValueError, AttributeError):
+            prev_seen = None
         res = sweep([m for m in MODELS if not names or m in names], bulk and not wide)
+        if bulk and not wide:
+            res["seen"] = prev_seen or {}
+        else:
+            mark_new(res, prev_seen)
         with open(os.path.join(HERE, "api_sweep_latest.json"), "w", encoding="utf-8") as f:
             json.dump(res, f, ensure_ascii=False, indent=1)
     if bulk:
@@ -521,6 +551,10 @@ def main():
         if bulk or "--all" in args or r.get("status") in ("可直接买", "可还价"):
             print(f"[{r['status']}] {r['model']} ${r['total']:.2f}（目标 ${r['target']}）{r['qtyText']} "
                   f"{'可还价' if r['bestOffer'] else '不可还价'} {r['seller']} {r['url']}")
+    for r in rows:
+        if r.get("newThisRound") and not bulk:
+            print(f"[本轮新候选] {r['model']} ${r['total']:.2f}（目标 ${r['target']}）{r['qtyText']} "
+                  f"{'可还价' if r['bestOffer'] else '不可还价'} 状态:{r['status']} {r['seller']} {r['url']}")
     if board:
         if res["errors"] and not from_json:
             sys.exit("本轮有请求失败，结果不完整，不更新行情板。")
