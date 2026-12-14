@@ -1,13 +1,13 @@
 {
- "queryTimeAmsterdam": "2026-12-14 17:05",
+ "queryTimeAmsterdam": "2026-12-14 17:35",
  "shipTo": "19713",
  "apiCalls": {
   "token": 1,
   "search": 12,
-  "item": 68,
+  "item": 69,
   "skipped": 194
  },
- "seconds": 15.1,
+ "seconds": 14.8,
  "errors": [],
  "items": [
   {
@@ -114,7 +114,7 @@
    "bestOffer": false,
    "condition": "Good - Refurbished",
    "seller": "wisetekmarket-ca",
-   "feedback": 22782,
+   "feedback": 22181,
    "positive": "99.0",
    "url": "https://www.ebay.com/itm/800845159515",
    "gone": false,
@@ -229,7 +229,7 @@
    "bestOffer": true,
    "condition": "Used",
    "seller": "joshvevans",
-   "feedback": 17,
+   "feedback": 14,
    "positive": "100.0",
    "url": "https://www.ebay.com/itm/168876755003",
    "gone": false,
@@ -252,7 +252,7 @@
    "bestOffer": false,
    "condition": "Used",
    "seller": "wazno",
-   "feedback": 49162,
+   "feedback": 48685,
    "positive": "99.7",
    "url": "https://www.ebay.com/itm/126987962393",
    "gone": false,
@@ -413,7 +413,7 @@
    "bestOffer": true,
    "condition": "Used",
    "seller": "digitalmind2000",
-   "feedback": 97554,
+   "feedback": 97555,
    "positive": "99.8",
    "url": "https://www.ebay.com/itm/187561176387",
    "gone": false,
@@ -459,7 +459,7 @@
    "bestOffer": false,
    "condition": "Excellent - Refurbished",
    "seller": "itsworthmore",
-   "feedback": 200898,
+   "feedback": 200901,
    "positive": "99.6",
    "url": "https://www.ebay.com/itm/287762938054",
    "gone": false,
@@ -551,7 +551,7 @@
    "bestOffer": true,
    "condition": "Used",
    "seller": "wazno",
-   "feedback": 49162,
+   "feedback": 48685,
    "positive": "99.7",
    "url": "https://www.ebay.com/itm/126888400088",
    "gone": false,
@@ -574,7 +574,7 @@
    "bestOffer": true,
    "condition": "Used",
    "seller": "egoods.supply",
-   "feedback": 27722,
+   "feedback": 27723,
    "positive": "99.9",
    "url": "https://www.ebay.com/itm/286077522287",
    "gone": false,
@@ -666,7 +666,7 @@
    "bestOffer": true,
    "condition": "Used",
    "seller": "jomar_3507",
-   "feedback": 2889,
+   "feedback": 2861,
    "positive": "99.8",
    "url": "https://www.ebay.com/itm/960291985525",
    "gone": false,
@@ -712,7 +712,7 @@
    "bestOffer": false,
    "condition": "Used",
    "seller": "muchwant",
-   "feedback": 5591,
+   "feedback": 5555,
    "positive": "99.9",
    "url": "https://www.ebay.com/itm/168923590041",
    "gone": false,
@@ -827,7 +827,7 @@
    "bestOffer": false,
    "condition": "Excellent - Refurbished",
    "seller": "lucite-bakelite",
-   "feedback": 14324,
+   "feedback": 14294,
    "positive": "99.9",
    "url": "https://www.ebay.com/itm/920240447677",
    "gone": false,
@@ -850,7 +850,7 @@
    "bestOffer": false,
    "condition": "Excellent - Refurbished",
    "seller": "hs_tech",
-   "feedback": 19613,
+   "feedback": 19469,
    "positive": "99.8",
    "url": "https://www.ebay.com/itm/128146675158",
    "gone": false,
@@ -873,7 +873,7 @@
    "bestOffer": true,
    "condition": "Used",
    "seller": "munimetal",
-   "feedback": 9170,
+   "feedback": 9059,
    "positive": "99.5",
    "url": "https://www.ebay.com/itm/335021373702",
    "gone": false,
@@ -953,7 +953,7 @@
    "returns": "不接受退货",
    "status": "可还价",
    "firstSeen": "12-14 17:05",
-   "newThisRound": true
+   "newThisRound": false
   },
   {
    "model": "P5000",
@@ -1243,7 +1243,7 @@
    "bestOffer": true,
    "condition": "Used",
    "seller": "ses_global_electronics",
-   "feedback": 11652,
+   "feedback": 11689,
    "positive": "99.7",
    "url": "https://www.ebay.com/itm/117524909610",
    "gone": false,
@@ -1266,7 +1266,7 @@
    "bestOffer": false,
    "condition": "Very Good - Refurbished",
    "seller": "mobileshark",
-   "feedback": 119389,
+   "feedback": 119390,
    "positive": "100.0",
    "url": "https://www.ebay.com/itm/307244616430",
    "gone": false,
@@ -1289,7 +1289,7 @@
    "bestOffer": false,
    "condition": "Used",
    "seller": "pooboo2000",
-   "feedback": 2549,
+   "feedback": 2553,
    "positive": "99.9",
    "url": "https://www.ebay.com/itm/880070107829",
    "gone": false,
@@ -1312,7 +1312,7 @@
    "bestOffer": true,
    "condition": "Used",
    "seller": "upcyclehq",
-   "feedback": 9624,
+   "feedback": 9626,
    "positive": "99.8",
    "url": "https://www.ebay.com/itm/198840442695",
    "gone": false,
@@ -1320,6 +1320,29 @@
    "qty": 1,
    "qtyMore": false,
    "qtyText": "1 件可买",
+   "returns": "接受退货",
+   "status": "可还价"
+  },
+  {
+   "model": "P2000",
+   "id": "168927032206",
+   "title": "#25 ♻ NVIDIA Quadro P2000 5GB GDDR5 PCIe 3.0 x16 Low Profile GPU Video Card ♻",
+   "price": 69.99,
+   "shipping": 11.75,
+   "total": 81.74,
+   "target": 70,
+   "need": 5,
+   "bestOffer": true,
+   "condition": "Used",
+   "seller": "maxjm1",
+   "feedback": 11602,
+   "positive": "99.8",
+   "url": "https://www.ebay.com/itm/168927032206",
+   "gone": false,
+   "sold": 0,
+   "qty": 2,
+   "qtyMore": false,
+   "qtyText": "2 件可买",
    "returns": "接受退货",
    "status": "可还价"
   },
@@ -1584,39 +1607,39 @@
   },
   "800845159515": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "137994000194": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "147685923121": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "357892619822": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "287717363550": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "168876755003": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "126987962393": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "168925596141": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "287761391680": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "336938619581": {
    "f": 0,
@@ -1624,43 +1647,43 @@
   },
   "327502602976": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "840211295274": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "237006297605": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "187561176387": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "860192194559": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "287762938054": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "227585931464": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "237238058597": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "237238090033": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "126888400088": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "880190057768": {
    "f": 0,
@@ -1668,15 +1691,15 @@
   },
   "206716231462": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "840189416771": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "267871845330": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "198859944365": {
    "f": 0,
@@ -1684,107 +1707,107 @@
   },
   "960291985525": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "860183498330": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "168923590041": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "860204545228": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "307281518528": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "920237623830": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "820442550312": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "920240447677": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "128146675158": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "335021373702": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "820450821916": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "257649874999": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "900118349971": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "840179266197": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "307249285796": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "307249287105": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "307249287416": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "307249287927": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "137986171235": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "168431394139": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "257878106174": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "920185120498": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "117524909610": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "307244616430": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "880070107829": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "198840442695": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "287789152284": {
    "f": 0,
@@ -1792,31 +1815,31 @@
   },
   "860215686221": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "820472834715": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "900067503505": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "168911791398": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "257869526790": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "960179030539": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "227660509934": {
    "f": 0,
-   "l": 1797264300
+   "l": 1797266102
   },
   "377712448677": {
    "f": 1797258894,
@@ -1828,7 +1851,7 @@
   },
   "900143314781": {
    "f": 1797264300,
-   "l": 1797264300
+   "l": 1797266102
   }
  }
 }
