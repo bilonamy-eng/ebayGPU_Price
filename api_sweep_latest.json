@@ -1,5 +1,5 @@
 {
- "queryTimeAmsterdam": "2026-12-14 12:04",
+ "queryTimeAmsterdam": "2026-12-14 12:35",
  "shipTo": "19713",
  "apiCalls": {
   "token": 1,
@@ -7,7 +7,7 @@
   "item": 72,
   "skipped": 196
  },
- "seconds": 13.3,
+ "seconds": 13.5,
  "errors": [],
  "items": [
   {
@@ -321,7 +321,7 @@
    "bestOffer": true,
    "condition": "Used",
    "seller": "kangaroopouch",
-   "feedback": 47,
+   "feedback": 46,
    "positive": "100.0",
    "url": "https://www.ebay.com/itm/168925596141",
    "gone": false,
@@ -459,7 +459,7 @@
    "bestOffer": true,
    "condition": "Used",
    "seller": "digitalmind2000",
-   "feedback": 97542,
+   "feedback": 97316,
    "positive": "99.8",
    "url": "https://www.ebay.com/itm/187561176387",
    "gone": false,
@@ -505,7 +505,7 @@
    "bestOffer": false,
    "condition": "Excellent - Refurbished",
    "seller": "itsworthmore",
-   "feedback": 200870,
+   "feedback": 200872,
    "positive": "99.6",
    "url": "https://www.ebay.com/itm/287762938054",
    "gone": false,
@@ -1337,10 +1337,10 @@
    "positive": "100.0",
    "url": "https://www.ebay.com/itm/307244616430",
    "gone": false,
-   "sold": 15,
-   "qty": 3,
+   "sold": 16,
+   "qty": 2,
    "qtyMore": false,
-   "qtyText": "3 件可买",
+   "qtyText": "2 件可买",
    "returns": "接受退货",
    "status": "略超，不可还价"
   },
