@@ -1,15 +1,38 @@
 {
- "queryTimeAmsterdam": "2026-12-14 22:04",
+ "queryTimeAmsterdam": "2026-12-14 22:35",
  "shipTo": "19713",
  "apiCalls": {
   "token": 1,
   "search": 12,
-  "item": 75,
-  "skipped": 196
+  "item": 77,
+  "skipped": 197
  },
- "seconds": 13.8,
+ "seconds": 18.5,
  "errors": [],
  "items": [
+  {
+   "model": "RTX 4000",
+   "id": "800930966806",
+   "title": "HP Nvidia Quadro RTX 4000 8GB GDDR6 Graphics Card (L40549-001)",
+   "price": 197.99,
+   "shipping": 0.0,
+   "total": 197.99,
+   "target": 170,
+   "need": 1,
+   "bestOffer": true,
+   "condition": "Used",
+   "seller": "bargainloop",
+   "feedback": 3024,
+   "positive": "99.5",
+   "url": "https://www.ebay.com/itm/800930966806",
+   "gone": false,
+   "sold": 1,
+   "qty": 1,
+   "qtyMore": false,
+   "qtyText": "1 件可买",
+   "returns": "不接受退货",
+   "status": "可还价"
+  },
   {
    "model": "RTX 6000",
    "id": "227631888545",
@@ -22,7 +45,7 @@
    "bestOffer": true,
    "condition": "Used",
    "seller": "smartresale",
-   "feedback": 32387,
+   "feedback": 32388,
    "positive": "99.8",
    "url": "https://www.ebay.com/itm/227631888545",
    "gone": false,
@@ -45,7 +68,7 @@
    "bestOffer": true,
    "condition": "Used",
    "seller": "smartresale",
-   "feedback": 32387,
+   "feedback": 32388,
    "positive": "99.8",
    "url": "https://www.ebay.com/itm/227631916779",
    "gone": false,
@@ -68,7 +91,7 @@
    "bestOffer": true,
    "condition": "Used",
    "seller": "smartresale",
-   "feedback": 32387,
+   "feedback": 32388,
    "positive": "99.8",
    "url": "https://www.ebay.com/itm/227631929425",
    "gone": false,
@@ -91,7 +114,7 @@
    "bestOffer": true,
    "condition": "Used",
    "seller": "smartresale",
-   "feedback": 32387,
+   "feedback": 32388,
    "positive": "99.8",
    "url": "https://www.ebay.com/itm/227632084289",
    "gone": false,
@@ -99,6 +122,29 @@
    "qty": 11,
    "qtyMore": false,
    "qtyText": "11 件可买",
+   "returns": "接受退货",
+   "status": "可还价"
+  },
+  {
+   "model": "RTX 6000",
+   "id": "940168005772",
+   "title": "Nvidia Quadro RTX 6000 - 24GB  Tested & Working",
+   "price": 950.0,
+   "shipping": 0.0,
+   "total": 950.0,
+   "target": 780,
+   "need": 1,
+   "bestOffer": true,
+   "condition": "Used",
+   "seller": "kase.ken",
+   "feedback": 467,
+   "positive": "100.0",
+   "url": "https://www.ebay.com/itm/940168005772",
+   "gone": false,
+   "sold": 0,
+   "qty": 1,
+   "qtyMore": false,
+   "qtyText": "1 件可买",
    "returns": "接受退货",
    "status": "可还价"
   },
@@ -114,7 +160,7 @@
    "bestOffer": false,
    "condition": "Good - Refurbished",
    "seller": "wisetekmarket-ca",
-   "feedback": 22794,
+   "feedback": 22181,
    "positive": "99.0",
    "url": "https://www.ebay.com/itm/800845159515",
    "gone": false,
@@ -229,7 +275,7 @@
    "bestOffer": true,
    "condition": "Used",
    "seller": "joshvevans",
-   "feedback": 17,
+   "feedback": 14,
    "positive": "100.0",
    "url": "https://www.ebay.com/itm/168876755003",
    "gone": false,
@@ -252,7 +298,7 @@
    "bestOffer": true,
    "condition": "Used",
    "seller": "wazno",
-   "feedback": 49199,
+   "feedback": 48685,
    "positive": "99.7",
    "url": "https://www.ebay.com/itm/126987962393",
    "gone": false,
@@ -463,7 +509,7 @@
    "bestOffer": true,
    "condition": "Used",
    "seller": "digitalmind2000",
-   "feedback": 97567,
+   "feedback": 97570,
    "positive": "99.8",
    "url": "https://www.ebay.com/itm/187561176387",
    "gone": false,
@@ -509,7 +555,7 @@
    "bestOffer": false,
    "condition": "Excellent - Refurbished",
    "seller": "itsworthmore",
-   "feedback": 200961,
+   "feedback": 200974,
    "positive": "99.6",
    "url": "https://www.ebay.com/itm/287762938054",
    "gone": false,
@@ -542,29 +588,6 @@
    "qtyText": "1 件可买",
    "returns": "不接受退货",
    "status": "可还价"
-  },
-  {
-   "model": "A4000",
-   "id": "376842360955",
-   "title": "Dell NVIDIA RTX A4000 16GB GDDR6 PCIe x16 Graphic Card Dell P/N: 0HGP0F Tested",
-   "price": 1069.99,
-   "shipping": 0.0,
-   "total": 1069.99,
-   "target": 930,
-   "need": 1,
-   "bestOffer": false,
-   "condition": "Used",
-   "seller": "minnesotacomputers",
-   "feedback": 30126,
-   "positive": "99.8",
-   "url": "https://www.ebay.com/itm/376842360955",
-   "gone": false,
-   "sold": 0,
-   "qty": 1,
-   "qtyMore": false,
-   "qtyText": "1 件可买",
-   "returns": "接受退货",
-   "status": "略超，不可还价"
   },
   {
    "model": "A5000",
@@ -624,7 +647,7 @@
    "bestOffer": true,
    "condition": "Used",
    "seller": "wazno",
-   "feedback": 48685,
+   "feedback": 49202,
    "positive": "99.7",
    "url": "https://www.ebay.com/itm/126888400088",
    "gone": false,
@@ -647,7 +670,7 @@
    "bestOffer": true,
    "condition": "Used",
    "seller": "egoods.supply",
-   "feedback": 27736,
+   "feedback": 27737,
    "positive": "99.9",
    "url": "https://www.ebay.com/itm/286077522287",
    "gone": false,
@@ -655,29 +678,6 @@
    "qty": 10,
    "qtyMore": true,
    "qtyText": "超过 10 件（eBay 只显示下限）",
-   "returns": "接受退货",
-   "status": "可还价"
-  },
-  {
-   "model": "RTX 4000 Ada",
-   "id": "137987867047",
-   "title": "5V11J75462 RTX4000 Ada 20GB 4DP LE",
-   "price": 1199.99,
-   "shipping": 7.99,
-   "total": 1207.98,
-   "target": 1000,
-   "need": 1,
-   "bestOffer": true,
-   "condition": "Used",
-   "seller": "ftgparts",
-   "feedback": 30098,
-   "positive": "99.7",
-   "url": "https://www.ebay.com/itm/137987867047",
-   "gone": false,
-   "sold": 0,
-   "qty": 1,
-   "qtyMore": false,
-   "qtyText": "1 件可买",
    "returns": "接受退货",
    "status": "可还价"
   },
@@ -804,6 +804,31 @@
   },
   {
    "model": "P4000",
+   "id": "327508430138",
+   "title": "NVIDIA Quadro P4000 8GB GDDR5 Graphics Card✅4x Display Port✅",
+   "price": 154.95,
+   "shipping": 0.0,
+   "total": 154.95,
+   "target": 150,
+   "need": 3,
+   "bestOffer": false,
+   "condition": "Used",
+   "seller": "e.geekmarche",
+   "feedback": 1244,
+   "positive": "100.0",
+   "url": "https://www.ebay.com/itm/327508430138",
+   "gone": false,
+   "sold": 0,
+   "qty": 3,
+   "qtyMore": false,
+   "qtyText": "3 件可买",
+   "returns": "接受退货",
+   "status": "略超，不可还价",
+   "firstSeen": "12-14 22:35",
+   "newThisRound": true
+  },
+  {
+   "model": "P4000",
    "id": "960291985525",
    "title": "NVIDIA QUADRO P4000 8GB GDDR5 x4 DP Video Graphics Card",
    "price": 154.99,
@@ -814,7 +839,7 @@
    "bestOffer": true,
    "condition": "Used",
    "seller": "jomar_3507",
-   "feedback": 2861,
+   "feedback": 2891,
    "positive": "99.8",
    "url": "https://www.ebay.com/itm/960291985525",
    "gone": false,
@@ -860,7 +885,7 @@
    "bestOffer": false,
    "condition": "Used",
    "seller": "muchwant",
-   "feedback": 5555,
+   "feedback": 5595,
    "positive": "99.9",
    "url": "https://www.ebay.com/itm/168923590041",
    "gone": false,
@@ -952,7 +977,7 @@
    "bestOffer": false,
    "condition": "Excellent - Refurbished",
    "seller": "lucite-bakelite",
-   "feedback": 14294,
+   "feedback": 14325,
    "positive": "99.9",
    "url": "https://www.ebay.com/itm/920240447677",
    "gone": false,
@@ -975,7 +1000,7 @@
    "bestOffer": false,
    "condition": "Excellent - Refurbished",
    "seller": "hs_tech",
-   "feedback": 19469,
+   "feedback": 19617,
    "positive": "99.8",
    "url": "https://www.ebay.com/itm/128146675158",
    "gone": false,
@@ -998,7 +1023,7 @@
    "bestOffer": true,
    "condition": "Used",
    "seller": "munimetal",
-   "feedback": 9059,
+   "feedback": 9172,
    "positive": "99.5",
    "url": "https://www.ebay.com/itm/335021373702",
    "gone": false,
@@ -1029,6 +1054,29 @@
    "qty": 10,
    "qtyMore": true,
    "qtyText": "超过 10 件（eBay 只显示下限）",
+   "returns": "接受退货",
+   "status": "可还价"
+  },
+  {
+   "model": "P4000",
+   "id": "168867039062",
+   "title": "8GB PNY Quadro P4000 4x DP PCI-E 3.0 x16 VCQP4000-PB Graphics Card",
+   "price": 199.16,
+   "shipping": 0.0,
+   "total": 199.16,
+   "target": 150,
+   "need": 3,
+   "bestOffer": true,
+   "condition": "New",
+   "seller": "silaxon",
+   "feedback": 21152,
+   "positive": "99.5",
+   "url": "https://www.ebay.com/itm/168867039062",
+   "gone": false,
+   "sold": 0,
+   "qty": 1,
+   "qtyMore": false,
+   "qtyText": "1 件可买",
    "returns": "接受退货",
    "status": "可还价"
   },
@@ -1393,7 +1441,7 @@
    "bestOffer": true,
    "condition": "Used",
    "seller": "ses_global_electronics",
-   "feedback": 11693,
+   "feedback": 11695,
    "positive": "99.7",
    "url": "https://www.ebay.com/itm/117524909610",
    "gone": false,
@@ -1508,7 +1556,7 @@
    "bestOffer": false,
    "condition": "Used",
    "seller": "cartridge_man07",
-   "feedback": 29792,
+   "feedback": 29793,
    "positive": "99.8",
    "url": "https://www.ebay.com/itm/168899389069",
    "gone": false,
@@ -1577,7 +1625,7 @@
    "bestOffer": false,
    "condition": "Used",
    "seller": "themaxmart",
-   "feedback": 20218,
+   "feedback": 20220,
    "positive": "99.8",
    "url": "https://www.ebay.com/itm/900067503505",
    "gone": false,
@@ -1692,11 +1740,11 @@
    "bestOffer": true,
    "condition": "Used",
    "seller": "itreplay",
-   "feedback": 73789,
+   "feedback": 73790,
    "positive": "99.9",
    "url": "https://www.ebay.com/itm/407427506627",
    "gone": false,
-   "sold": 2,
+   "sold": 3,
    "qty": 10,
    "qtyMore": true,
    "qtyText": "超过 10 件（eBay 只显示下限）",
@@ -1715,7 +1763,7 @@
    "bestOffer": false,
    "condition": "Used",
    "seller": "reservertech",
-   "feedback": 8056,
+   "feedback": 8058,
    "positive": "99.8",
    "url": "https://www.ebay.com/itm/127948275903",
    "gone": false,
@@ -1738,7 +1786,7 @@
    "bestOffer": false,
    "condition": "Used",
    "seller": "cartridge_man07",
-   "feedback": 29792,
+   "feedback": 29793,
    "positive": "99.8",
    "url": "https://www.ebay.com/itm/168899389076",
    "gone": false,
@@ -1757,39 +1805,39 @@
   },
   "800845159515": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "137994000194": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "147685923121": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "357892619822": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "287717363550": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "168876755003": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "126987962393": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "168925596141": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "287761391680": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "336938619581": {
    "f": 0,
@@ -1797,43 +1845,43 @@
   },
   "327502602976": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "840211295274": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "237006297605": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "187561176387": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "860192194559": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "287762938054": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "227585931464": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "237238058597": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "237238090033": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "126888400088": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "880190057768": {
    "f": 0,
@@ -1841,7 +1889,7 @@
   },
   "206716231462": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "840189416771": {
    "f": 0,
@@ -1849,7 +1897,7 @@
   },
   "267871845330": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "198859944365": {
    "f": 0,
@@ -1857,23 +1905,23 @@
   },
   "960291985525": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "860183498330": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "168923590041": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "860204545228": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "307281518528": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "920237623830": {
    "f": 0,
@@ -1881,83 +1929,83 @@
   },
   "820442550312": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "920240447677": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "128146675158": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "335021373702": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "820450821916": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "257649874999": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "900118349971": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "840179266197": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "307249285796": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "307249287105": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "307249287416": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "307249287927": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "137986171235": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "168431394139": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "257878106174": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "920185120498": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "117524909610": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "307244616430": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "880070107829": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "198840442695": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "287789152284": {
    "f": 0,
@@ -1965,31 +2013,31 @@
   },
   "860215686221": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "820472834715": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "900067503505": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "168911791398": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "257869526790": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "960179030539": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "227660509934": {
    "f": 0,
-   "l": 1797282290
+   "l": 1797284108
   },
   "377712448677": {
    "f": 1797258894,
@@ -2009,31 +2057,35 @@
   },
   "237227782343": {
    "f": 1797273287,
-   "l": 1797282290
+   "l": 1797284108
   },
   "168927242209": {
    "f": 1797275105,
-   "l": 1797282290
+   "l": 1797284108
   },
   "257898385593": {
    "f": 1797275105,
-   "l": 1797282290
+   "l": 1797284108
   },
   "960312435265": {
    "f": 1797276891,
-   "l": 1797282290
+   "l": 1797284108
   },
   "960312443584": {
    "f": 1797276891,
-   "l": 1797282290
+   "l": 1797284108
   },
   "138008376691": {
    "f": 1797278728,
-   "l": 1797282290
+   "l": 1797284108
   },
   "840221079463": {
    "f": 1797280499,
-   "l": 1797282290
+   "l": 1797284108
+  },
+  "327508430138": {
+   "f": 1797284108,
+   "l": 1797284108
   }
  }
 }
