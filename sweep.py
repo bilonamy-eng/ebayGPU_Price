@@ -59,7 +59,7 @@ MODELS = {
 # "RTX 5000":     ("Quadro RTX 5000 16GB",   425, 1, r"rtx ?5000", r"ada|a5000|32 ?gb", GPU_CAT),
  "RTX 6000":     ("Quadro RTX 6000 24GB",   780, 1, r"rtx ?6000", r"ada|a6000|48 ?gb", GPU_CAT),
  "A2000":        ("RTX A2000",              300, 1, r"a2000", r"\b[48] ?gb", GPU_CAT),
- "A4000":        ("RTX A4000 16GB",         930, 1, r"a4000", r"a4000h", GPU_CAT),
+ "A4000":        ("RTX A4000 16GB",         900, 1, r"a4000", r"a4000h", GPU_CAT),
  "A5000":        ("RTX A5000 24GB",        2000, 1, r"a5000", r"", GPU_CAT),
 # "A6000":        ("RTX A6000 48GB",        3500, 1, r"a6000", r"", GPU_CAT),
  "RTX 4000 Ada": ("RTX 4000 Ada 20GB",     1000, 1, r"4000.*ada|ada.*4000", r"", GPU_CAT),
