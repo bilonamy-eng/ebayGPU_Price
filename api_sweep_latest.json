@@ -1,11 +1,11 @@
 {
- "queryTimeAmsterdam": "2026-12-30 11:04",
+ "queryTimeAmsterdam": "2026-12-30 12:05",
  "shipTo": "19713",
  "apiCalls": {
   "token": 1,
   "search": 12,
   "item": 61,
-  "skipped": 174
+  "skipped": 173
  },
  "seconds": 10.5,
  "errors": [],
@@ -22,8 +22,8 @@
    "bestOffer": true,
    "condition": "Used",
    "seller": "smartresale",
-   "feedback": 33072,
-   "positive": "99.7",
+   "feedback": 32702,
+   "positive": "99.8",
    "url": "https://www.ebay.com/itm/227631888545",
    "gone": false,
    "sold": 24,
@@ -45,8 +45,8 @@
    "bestOffer": true,
    "condition": "Used",
    "seller": "smartresale",
-   "feedback": 33072,
-   "positive": "99.7",
+   "feedback": 32702,
+   "positive": "99.8",
    "url": "https://www.ebay.com/itm/227631916779",
    "gone": false,
    "sold": 6,
@@ -68,8 +68,8 @@
    "bestOffer": true,
    "condition": "Used",
    "seller": "smartresale",
-   "feedback": 33072,
-   "positive": "99.7",
+   "feedback": 32702,
+   "positive": "99.8",
    "url": "https://www.ebay.com/itm/227631929425",
    "gone": false,
    "sold": 1,
@@ -91,8 +91,8 @@
    "bestOffer": false,
    "condition": "Used",
    "seller": "uventure",
-   "feedback": 9780,
-   "positive": "99.8",
+   "feedback": 9698,
+   "positive": "99.7",
    "url": "https://www.ebay.com/itm/117586673796",
    "gone": false,
    "sold": 0,
@@ -233,7 +233,7 @@
    "bestOffer": true,
    "condition": "Used",
    "seller": "quantumshelf-407",
-   "feedback": 35,
+   "feedback": 32,
    "positive": "100.0",
    "url": "https://www.ebay.com/itm/860272371631",
    "gone": false,
@@ -371,7 +371,7 @@
    "bestOffer": false,
    "condition": "Good - Refurbished",
    "seller": "itsworthmore",
-   "feedback": 205276,
+   "feedback": 205282,
    "positive": "99.6",
    "url": "https://www.ebay.com/itm/900192646145",
    "gone": false,
@@ -394,7 +394,7 @@
    "bestOffer": true,
    "condition": "Used",
    "seller": "wazno",
-   "feedback": 50210,
+   "feedback": 50211,
    "positive": "99.7",
    "url": "https://www.ebay.com/itm/126888400088",
    "gone": false,
@@ -580,7 +580,7 @@
    "bestOffer": true,
    "condition": "Used",
    "seller": "wazno",
-   "feedback": 50210,
+   "feedback": 49691,
    "positive": "99.7",
    "url": "https://www.ebay.com/itm/127526747707",
    "gone": false,
@@ -603,7 +603,7 @@
    "bestOffer": false,
    "condition": "Used",
    "seller": "turbo.pc",
-   "feedback": 1429,
+   "feedback": 1423,
    "positive": "100.0",
    "url": "https://www.ebay.com/itm/117583422184",
    "gone": false,
@@ -649,7 +649,7 @@
    "bestOffer": false,
    "condition": "Used",
    "seller": "techredosurplus",
-   "feedback": 75473,
+   "feedback": 75474,
    "positive": "99.9",
    "url": "https://www.ebay.com/itm/801093461176",
    "gone": false,
@@ -672,7 +672,7 @@
    "bestOffer": true,
    "condition": "Used",
    "seller": "lamdoi",
-   "feedback": 10980,
+   "feedback": 10936,
    "positive": "99.7",
    "url": "https://www.ebay.com/itm/227664202109",
    "gone": false,
@@ -695,7 +695,7 @@
    "bestOffer": true,
    "condition": "Used",
    "seller": "lamdoi",
-   "feedback": 10980,
+   "feedback": 10936,
    "positive": "99.7",
    "url": "https://www.ebay.com/itm/227664202437",
    "gone": false,
@@ -718,7 +718,7 @@
    "bestOffer": true,
    "condition": "Used",
    "seller": "lamdoi",
-   "feedback": 10980,
+   "feedback": 10936,
    "positive": "99.7",
    "url": "https://www.ebay.com/itm/227664202877",
    "gone": false,
@@ -741,7 +741,7 @@
    "bestOffer": true,
    "condition": "Used",
    "seller": "lamdoi",
-   "feedback": 10980,
+   "feedback": 10936,
    "positive": "99.7",
    "url": "https://www.ebay.com/itm/198871866067",
    "gone": false,
@@ -764,7 +764,7 @@
    "bestOffer": true,
    "condition": "Used",
    "seller": "lamdoi",
-   "feedback": 10980,
+   "feedback": 10936,
    "positive": "99.7",
    "url": "https://www.ebay.com/itm/198871869715",
    "gone": false,
@@ -787,7 +787,7 @@
    "bestOffer": true,
    "condition": "Used",
    "seller": "lamdoi",
-   "feedback": 10980,
+   "feedback": 10936,
    "positive": "99.7",
    "url": "https://www.ebay.com/itm/198871872331",
    "gone": false,
@@ -810,7 +810,7 @@
    "bestOffer": true,
    "condition": "Used",
    "seller": "lamdoi",
-   "feedback": 10980,
+   "feedback": 10936,
    "positive": "99.7",
    "url": "https://www.ebay.com/itm/206772630222",
    "gone": false,
@@ -833,7 +833,7 @@
    "bestOffer": true,
    "condition": "Used",
    "seller": "lamdoi",
-   "feedback": 10980,
+   "feedback": 10936,
    "positive": "99.7",
    "url": "https://www.ebay.com/itm/227664206245",
    "gone": false,
@@ -856,7 +856,7 @@
    "bestOffer": true,
    "condition": "Used",
    "seller": "lamdoi",
-   "feedback": 10980,
+   "feedback": 10936,
    "positive": "99.7",
    "url": "https://www.ebay.com/itm/206772630821",
    "gone": false,
@@ -879,7 +879,7 @@
    "bestOffer": true,
    "condition": "Used",
    "seller": "lamdoi",
-   "feedback": 10980,
+   "feedback": 10936,
    "positive": "99.7",
    "url": "https://www.ebay.com/itm/206772632745",
    "gone": false,
@@ -948,7 +948,7 @@
    "bestOffer": true,
    "condition": "Used",
    "seller": "discountparts99",
-   "feedback": 11993,
+   "feedback": 11947,
    "positive": "99.8",
    "url": "https://www.ebay.com/itm/156949637317",
    "gone": false,
@@ -971,7 +971,7 @@
    "bestOffer": false,
    "condition": "Used",
    "seller": "atmarktradinginc",
-   "feedback": 2602,
+   "feedback": 2612,
    "positive": "99.1",
    "url": "https://www.ebay.com/itm/224476545475",
    "gone": false,
@@ -996,7 +996,7 @@
    "bestOffer": false,
    "condition": "Used",
    "seller": "eyep3repair",
-   "feedback": 745,
+   "feedback": 754,
    "positive": "99.4",
    "url": "https://www.ebay.com/itm/117574044126",
    "gone": false,
@@ -1111,8 +1111,8 @@
    "bestOffer": false,
    "condition": "Used",
    "seller": "alpaya007",
-   "feedback": 1156,
-   "positive": "98.0",
+   "feedback": 1161,
+   "positive": "97.9",
    "url": "https://www.ebay.com/itm/168431394139",
    "gone": false,
    "sold": 1,
@@ -1134,7 +1134,7 @@
    "bestOffer": true,
    "condition": "Used",
    "seller": "coastaldrivesupply",
-   "feedback": 197,
+   "feedback": 203,
    "positive": "100.0",
    "url": "https://www.ebay.com/itm/257921701285",
    "gone": false,
@@ -1157,7 +1157,7 @@
    "bestOffer": false,
    "condition": "Very Good - Refurbished",
    "seller": "lucite-bakelite",
-   "feedback": 14355,
+   "feedback": 14388,
    "positive": "99.9",
    "url": "https://www.ebay.com/itm/860275095713",
    "gone": false,
@@ -1182,7 +1182,7 @@
    "bestOffer": true,
    "condition": "Used",
    "seller": "naturalevolution",
-   "feedback": 13125,
+   "feedback": 13141,
    "positive": "99.6",
    "url": "https://www.ebay.com/itm/206783759378",
    "gone": false,
@@ -1274,7 +1274,7 @@
    "bestOffer": false,
    "condition": "Used",
    "seller": "techredosurplus",
-   "feedback": 75473,
+   "feedback": 75474,
    "positive": "99.9",
    "url": "https://www.ebay.com/itm/900192711522",
    "gone": false,
@@ -1297,7 +1297,7 @@
    "bestOffer": false,
    "condition": "Used",
    "seller": "cheaprparts1",
-   "feedback": 415,
+   "feedback": 418,
    "positive": "100.0",
    "url": "https://www.ebay.com/itm/128265363549",
    "gone": false,
@@ -1343,8 +1343,8 @@
    "bestOffer": false,
    "condition": "Used",
    "seller": "cartridge_man07",
-   "feedback": 29900,
-   "positive": "99.7",
+   "feedback": 30063,
+   "positive": "99.8",
    "url": "https://www.ebay.com/itm/168899389069",
    "gone": false,
    "sold": 0,
@@ -1389,7 +1389,7 @@
    "bestOffer": false,
    "condition": "Used",
    "seller": "reservertech",
-   "feedback": 8300,
+   "feedback": 8302,
    "positive": "99.9",
    "url": "https://www.ebay.com/itm/127948275903",
    "gone": false,
@@ -1412,7 +1412,7 @@
    "bestOffer": false,
    "condition": "Used",
    "seller": "cartridge_man07",
-   "feedback": 30062,
+   "feedback": 30063,
    "positive": "99.8",
    "url": "https://www.ebay.com/itm/168899389076",
    "gone": false,
@@ -1427,11 +1427,11 @@
  "seen": {
   "287717363550": {
    "f": 0,
-   "l": 1798625089
+   "l": 1798628713
   },
   "237006297605": {
    "f": 0,
-   "l": 1798625089
+   "l": 1798628713
   },
   "187561176387": {
    "f": 0,
@@ -1439,31 +1439,31 @@
   },
   "237238058597": {
    "f": 0,
-   "l": 1798625089
+   "l": 1798628713
   },
   "126888400088": {
    "f": 0,
-   "l": 1798625089
+   "l": 1798628713
   },
   "307249285796": {
    "f": 0,
-   "l": 1798625089
+   "l": 1798628713
   },
   "307249287105": {
    "f": 0,
-   "l": 1798625089
+   "l": 1798628713
   },
   "307249287416": {
    "f": 0,
-   "l": 1798625089
+   "l": 1798628713
   },
   "307249287927": {
    "f": 0,
-   "l": 1798625089
+   "l": 1798628713
   },
   "168431394139": {
    "f": 0,
-   "l": 1798625089
+   "l": 1798628713
   },
   "257878106174": {
    "f": 0,
@@ -1475,11 +1475,11 @@
   },
   "880070107829": {
    "f": 0,
-   "l": 1798625089
+   "l": 1798628713
   },
   "168927242209": {
    "f": 1797275105,
-   "l": 1798625089
+   "l": 1798628713
   },
   "840221079463": {
    "f": 1797280499,
@@ -1487,47 +1487,47 @@
   },
   "336943877102": {
    "f": 1797372296,
-   "l": 1798625089
+   "l": 1798628713
   },
   "227664202109": {
    "f": 1797404715,
-   "l": 1798625089
+   "l": 1798628713
   },
   "227664202437": {
    "f": 1797404715,
-   "l": 1798625089
+   "l": 1798628713
   },
   "227664202877": {
    "f": 1797404715,
-   "l": 1798625089
+   "l": 1798628713
   },
   "198871866067": {
    "f": 1797404715,
-   "l": 1798625089
+   "l": 1798628713
   },
   "198871869715": {
    "f": 1797404715,
-   "l": 1798625089
+   "l": 1798628713
   },
   "198871872331": {
    "f": 1797404715,
-   "l": 1798625089
+   "l": 1798628713
   },
   "206772630222": {
    "f": 1797404715,
-   "l": 1798625089
+   "l": 1798628713
   },
   "227664206245": {
    "f": 1797404715,
-   "l": 1798625089
+   "l": 1798628713
   },
   "206772630821": {
    "f": 1797404715,
-   "l": 1798625089
+   "l": 1798628713
   },
   "206772632745": {
    "f": 1797404715,
-   "l": 1798625089
+   "l": 1798628713
   },
   "168933949187": {
    "f": 1797539711,
@@ -1535,15 +1535,15 @@
   },
   "147733890937": {
    "f": 1797541523,
-   "l": 1798625089
+   "l": 1798628713
   },
   "227654379000": {
    "f": 1797543296,
-   "l": 1798625089
+   "l": 1798628713
   },
   "366889863500": {
    "f": 1797577512,
-   "l": 1798625089
+   "l": 1798628713
   },
   "376571790496": {
    "f": 1797617106,
@@ -1551,11 +1551,11 @@
   },
   "117574044126": {
    "f": 1797631499,
-   "l": 1798625089
+   "l": 1798628713
   },
   "227669867946": {
    "f": 1797750315,
-   "l": 1798625089
+   "l": 1798628713
   },
   "227632176486": {
    "f": 1797798893,
@@ -1567,7 +1567,7 @@
   },
   "147662795606": {
    "f": 1797923122,
-   "l": 1798625089
+   "l": 1798628713
   },
   "168941721828": {
    "f": 1797923122,
@@ -1583,31 +1583,31 @@
   },
   "237267956986": {
    "f": 1798036516,
-   "l": 1798625089
+   "l": 1798628713
   },
   "237267959110": {
    "f": 1798036516,
-   "l": 1798625089
+   "l": 1798628713
   },
   "377718712555": {
    "f": 1798045491,
-   "l": 1798625089
+   "l": 1798628713
   },
   "900158476024": {
    "f": 1798045491,
-   "l": 1798625089
+   "l": 1798628713
   },
   "900192646145": {
    "f": 1798054516,
-   "l": 1798625089
+   "l": 1798628713
   },
   "820517503202": {
    "f": 1798054516,
-   "l": 1798625089
+   "l": 1798628713
   },
   "900192711522": {
    "f": 1798056296,
-   "l": 1798625089
+   "l": 1798628713
   },
   "407455998244": {
    "f": 1798196707,
@@ -1623,7 +1623,7 @@
   },
   "117583032377": {
    "f": 1798311897,
-   "l": 1798625089
+   "l": 1798628713
   },
   "168916752754": {
    "f": 1798328095,
@@ -1631,7 +1631,7 @@
   },
   "117583422184": {
    "f": 1798355129,
-   "l": 1798625089
+   "l": 1798628713
   },
   "940197041027": {
    "f": 1798355129,
@@ -1647,11 +1647,11 @@
   },
   "860246548448": {
    "f": 1798365891,
-   "l": 1798625089
+   "l": 1798628713
   },
   "860246558170": {
    "f": 1798369507,
-   "l": 1798625089
+   "l": 1798628713
   },
   "128272609211": {
    "f": 1798391094,
@@ -1691,15 +1691,15 @@
   },
   "257921701285": {
    "f": 1798475692,
-   "l": 1798625089
+   "l": 1798628713
   },
   "127526747707": {
    "f": 1798479303,
-   "l": 1798625089
+   "l": 1798628713
   },
   "860272371631": {
    "f": 1798482895,
-   "l": 1798625089
+   "l": 1798628713
   },
   "880243579428": {
    "f": 1798484696,
@@ -1707,7 +1707,7 @@
   },
   "801093461176": {
    "f": 1798488289,
-   "l": 1798625089
+   "l": 1798628713
   },
   "801003448382": {
    "f": 1798491902,
@@ -1719,7 +1719,7 @@
   },
   "820494122611": {
    "f": 1798495504,
-   "l": 1798625089
+   "l": 1798628713
   },
   "168955187895": {
    "f": 1798527924,
@@ -1727,11 +1727,11 @@
   },
   "206783759378": {
    "f": 1798527924,
-   "l": 1798625089
+   "l": 1798628713
   },
   "128265363549": {
    "f": 1798527924,
-   "l": 1798625089
+   "l": 1798628713
   },
   "860274857333": {
    "f": 1798558501,
@@ -1751,7 +1751,7 @@
   },
   "860275095713": {
    "f": 1798565704,
-   "l": 1798625089
+   "l": 1798628713
   },
   "267702389132": {
    "f": 1798569298,
@@ -1767,7 +1767,7 @@
   },
   "287823708801": {
    "f": 1798576501,
-   "l": 1798625089
+   "l": 1798628713
   },
   "820540954436": {
    "f": 1798576501,
@@ -1779,7 +1779,7 @@
   },
   "117586673796": {
    "f": 1798580104,
-   "l": 1798625089
+   "l": 1798628713
   },
   "128276308158": {
    "f": 1798580104,
@@ -1787,11 +1787,11 @@
   },
   "860275516553": {
    "f": 1798580104,
-   "l": 1798625089
+   "l": 1798628713
   },
   "224476545475": {
    "f": 1798614311,
-   "l": 1798625089
+   "l": 1798628713
   }
  }
 }
